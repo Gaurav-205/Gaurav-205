@@ -1,17 +1,17 @@
 {
   "username": "Gaurav-205",
-  "generated_at": "2026-11-28T15:38:19Z",
+  "generated_at": "2026-11-29T15:39:10Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 2567,
-  "active_days": 228,
-  "avg_per_active_day": 11.3,
+  "total_contributions": 2512,
+  "active_days": 224,
+  "avg_per_active_day": 11.2,
   "current_streak": {
-    "length": 19,
+    "length": 20,
     "start": "2026-11-09",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
     "length": 20,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 83
+      "total": 27
     },
     {
       "month": "2025-12",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 595
+      "total": 596
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2025-11-29",
-      "count": 41,
-      "level": 2
-    },
     {
       "date": "2025-11-30",
       "count": 27,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
