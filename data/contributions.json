@@ -1,22 +1,22 @@
 {
   "username": "Gaurav-205",
-  "generated_at": "2026-11-29T15:39:10Z",
+  "generated_at": "2026-11-30T19:24:27Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total_contributions": 2512,
-  "active_days": 224,
-  "avg_per_active_day": 11.2,
+  "total_contributions": 2515,
+  "active_days": 226,
+  "avg_per_active_day": 11.1,
   "current_streak": {
-    "length": 20,
+    "length": 22,
     "start": "2026-11-09",
-    "end": "2026-11-28"
+    "end": "2026-11-30"
   },
   "longest_streak": {
-    "length": 20,
-    "start": "2026-06-06",
-    "end": "2026-06-25"
+    "length": 22,
+    "start": "2026-11-09",
+    "end": "2026-11-30"
   },
   "best_day": {
     "date": "2026-11-18",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 596
+      "total": 599
     }
   ],
   "days": [
@@ -1899,8 +1899,13 @@
     },
     {
       "date": "2026-11-29",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 2,
+      "level": 1
     }
   ]
 }
